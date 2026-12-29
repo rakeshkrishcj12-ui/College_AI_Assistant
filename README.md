@@ -25,3 +25,18 @@ The application crawls college webpages, extracts information from PDF documents
 | PDF Extraction | PyMuPDF |
 | Text Embeddings | Sentence Transformers |
 | Embedding
+
+
+## Application Screenshots
+
+### 1. Application Home Screen
+![Application Home Screen](screenshots/home.png)
+
+### 2. Website Validation and Knowledge Base
+![Website Setup](screenshots/website_setup.png)
+
+### 3. English Chatbot Response
+![English Chatbot Response](screenshots/english_response.png)
+
+### 4. Tamil Chatbot Response
+![Tamil Chatbot Response](screenshots/tamil_response.png)
