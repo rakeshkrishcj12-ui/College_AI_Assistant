@@ -1,3 +1,10 @@
+
+streamlit
+requests
+beautifulsoup4
+python-dotenv
 pymupdf
 sentence-transformers
+chromadb
 google-genai
+pytest

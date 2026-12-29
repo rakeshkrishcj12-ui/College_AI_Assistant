@@ -5,3 +5,5 @@ __pycache__/
 .pytest_cache/
 data/chroma_db/
 *.sqlite3
+fresh_test_env/
+.venv/
